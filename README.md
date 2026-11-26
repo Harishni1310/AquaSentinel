@@ -1,3 +1,4 @@
+3AYJMJ
 # 💧 AquaSense AI — Water Quality Monitoring System
 
 An AI-powered water quality monitoring and prediction web application built with **FastAPI**, **Vite (Vanilla JS)**, and a trained **Random Forest** machine learning model.
